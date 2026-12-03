@@ -120,9 +120,16 @@
   },
   "p18-wordpress-wix": {
     "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/7657324439318782739",
-    "state": "PROCESSING",
+    "state": "LIVE",
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpOTkQwN0l0akhGWTFtekdvQUJnMFBR",
     "createTime": "2026-12-02T05:59:49.028749784Z",
     "planned": "2026-12-01"
+  },
+  "p19-avocats": {
+    "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/375695353790650850",
+    "state": "PROCESSING",
+    "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDoxOHhEeTAxSS12eXZtM2s1U2t5MmhR",
+    "createTime": "2026-12-03T10:29:49.572824970Z",
+    "planned": "2026-12-03"
   }
 }
