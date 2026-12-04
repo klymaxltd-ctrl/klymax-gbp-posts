@@ -127,9 +127,16 @@
   },
   "p19-avocats": {
     "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/375695353790650850",
-    "state": "PROCESSING",
+    "state": "LIVE",
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDoxOHhEeTAxSS12eXZtM2s1U2t5MmhR",
     "createTime": "2026-12-03T10:29:49.572824970Z",
     "planned": "2026-12-03"
+  },
+  "p20-ads-b2b": {
+    "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/2234747000201402394",
+    "state": "PROCESSING",
+    "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpmVnEtTlJHZDJ3NkFJaE5tUlI3eU5n",
+    "createTime": "2026-12-04T17:14:25.790123407Z",
+    "planned": "2026-12-04"
   }
 }
