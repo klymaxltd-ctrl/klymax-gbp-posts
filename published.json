@@ -138,5 +138,12 @@
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpmVnEtTlJHZDJ3NkFJaE5tUlI3eU5n",
     "createTime": "2026-12-04T17:14:25.790123407Z",
     "planned": "2026-12-04"
+  },
+  "p21-camiflor": {
+    "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/6745961749344870655",
+    "state": "PROCESSING",
+    "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpIcUdVbmFteGlDdkJfYlZLd08tRzB3",
+    "createTime": "2026-12-07T22:01:32.870012158Z",
+    "planned": "2026-12-07"
   }
 }
