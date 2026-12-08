@@ -141,9 +141,16 @@
   },
   "p21-camiflor": {
     "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/6745961749344870655",
-    "state": "PROCESSING",
+    "state": "LIVE",
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpIcUdVbmFteGlDdkJfYlZLd08tRzB3",
     "createTime": "2026-12-07T22:01:32.870012158Z",
     "planned": "2026-12-07"
+  },
+  "p22-details-appeler": {
+    "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/2739354928161005322",
+    "state": "PROCESSING",
+    "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDotLTVyQUF2eUtMcjZ2dEpsTnE0UWhB",
+    "createTime": "2026-12-08T20:42:53.472091515Z",
+    "planned": "2026-12-08"
   }
 }
