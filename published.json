@@ -155,9 +155,16 @@
   },
   "p23-avis-monts": {
     "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/3743005161980083870",
-    "state": "PROCESSING",
+    "state": "LIVE",
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDp5bzc2MjV2dlZXUzJVN0NCbzVDVGdB",
     "createTime": "2026-12-09T23:36:58.273142863Z",
     "planned": "2026-12-10"
+  },
+  "p24-ads-escalade": {
+    "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/3235036239710036989",
+    "state": "PROCESSING",
+    "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpjU0lQRE9zUy1vM3F5VnQ3VUxvaFRB",
+    "createTime": "2026-12-11T01:48:34.672439153Z",
+    "planned": "2026-12-11"
   }
 }
