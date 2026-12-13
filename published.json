@@ -166,5 +166,12 @@
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpjU0lQRE9zUy1vM3F5VnQ3VUxvaFRB",
     "createTime": "2026-12-11T01:48:34.672439153Z",
     "planned": "2026-12-11"
+  },
+  "p25-rivazur": {
+    "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/8219161493482293713",
+    "state": "PROCESSING",
+    "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpxZURCNVVtTTJOaFNuX0djend3ZTlR",
+    "createTime": "2026-12-13T23:59:34.172366998Z",
+    "planned": "2026-12-14"
   }
 }
