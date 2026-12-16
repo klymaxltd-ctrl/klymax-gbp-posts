@@ -176,7 +176,7 @@
   },
   "p26-agent-ia": {
     "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/9021929491912719267",
-    "state": "PROCESSING",
+    "state": "LIVE",
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpzY21DNTNwaUdwTGJ4T2tVdUZWOFpR",
     "createTime": "2026-12-15T05:28:03.549440408Z",
     "planned": "2026-12-15"
