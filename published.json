@@ -180,5 +180,12 @@
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpzY21DNTNwaUdwTGJ4T2tVdUZWOFpR",
     "createTime": "2026-12-15T05:28:03.549440408Z",
     "planned": "2026-12-15"
+  },
+  "p27-seo-geo": {
+    "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/2866162575461337496",
+    "state": "PROCESSING",
+    "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpVQzNCSWZaVjMtMmltRG1IVXZzOGpn",
+    "createTime": "2026-12-17T15:16:43.361533288Z",
+    "planned": "2026-12-17"
   }
 }
