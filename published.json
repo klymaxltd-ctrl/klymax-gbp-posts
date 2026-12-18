@@ -183,9 +183,16 @@
   },
   "p27-seo-geo": {
     "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/2866162575461337496",
-    "state": "PROCESSING",
+    "state": "LIVE",
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpVQzNCSWZaVjMtMmltRG1IVXZzOGpn",
     "createTime": "2026-12-17T15:16:43.361533288Z",
     "planned": "2026-12-17"
+  },
+  "p28-isack-shop": {
+    "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/3182876016995715858",
+    "state": "PROCESSING",
+    "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDo1OVh0OC11TzV4Vzd4bGFVVzZONVZR",
+    "createTime": "2026-12-18T15:12:12.498288158Z",
+    "planned": "2026-12-18"
   }
 }
