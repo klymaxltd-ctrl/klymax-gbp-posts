@@ -204,9 +204,16 @@
   },
   "p30-ads-cosmetique": {
     "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/6606369493139348036",
-    "state": "PROCESSING",
+    "state": "LIVE",
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDpwWjNKRTdhSXRNekZrY21scmxBYV9n",
     "createTime": "2026-12-22T16:01:50.548219706Z",
     "planned": "2026-12-22"
+  },
+  "p31-maquette-2027": {
+    "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/5829855862255533261",
+    "state": "PROCESSING",
+    "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtb3BfaDpFTzZZMHRSWGIzZy15cUFrcEV3UWd3",
+    "createTime": "2026-12-23T15:55:25.374118639Z",
+    "planned": "2026-12-23"
   }
 }
