@@ -211,9 +211,16 @@
   },
   "p31-maquette-2027": {
     "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/5829855862255533261",
-    "state": "PROCESSING",
+    "state": "LIVE",
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtb3BfaDpFTzZZMHRSWGIzZy15cUFrcEV3UWd3",
     "createTime": "2026-12-23T15:55:25.374118639Z",
     "planned": "2026-12-23"
+  },
+  "p32-ads-chasse": {
+    "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/8066994431872215651",
+    "state": "PROCESSING",
+    "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDo2SEgtX0EyRE90SjgxQW4xaTE2ekF3",
+    "createTime": "2026-12-24T15:49:39.635508180Z",
+    "planned": "2026-12-24"
   }
 }
