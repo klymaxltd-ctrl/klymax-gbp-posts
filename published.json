@@ -232,7 +232,7 @@
   },
   "p34-landing-page": {
     "name": "accounts/110390199561148926648/locations/10221904394084913389/localPosts/2042173166609715085",
-    "state": "PROCESSING",
+    "state": "LIVE",
     "searchUrl": "https://local.google.com/place?id=2635698393702422232&use=posts&lpsid=CAIQACoeChxtc3BfaDprNlZpZHlqV1Z0MzQ0N1FrYVlkR3dR",
     "createTime": "2026-12-29T16:41:40.305217872Z",
     "planned": "2026-12-29"
